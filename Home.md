@@ -1,3 +1,3 @@
 ## Grupo 5
-**Integrantes: ** Paul Soto, Diego Jumbo
+**Integrantes:** Paul Soto, Diego Jumbo
 
